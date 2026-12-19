@@ -1,0 +1,39 @@
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "skydesk_app",
+    "password": "CHANGE_ME_DB_PASSWORD",
+    "name": "skydesk_db"
+  },
+  "payment": {
+    "mode": "mock",
+    "easypaisa": {
+      "url": "REPLACE_WITH_URL_FROM_EASYPAISA_DOCS",
+      "storeId": "YOUR_STORE_ID",
+      "credentials": "YOUR_CREDENTIALS_FROM_EASYPAISA",
+      "hashKey": "YOUR_HASH_KEY",
+      "caBundle": "C:/msys64/ucrt64/etc/ssl/certs/ca-bundle.crt"
+    }
+  },
+  "email": {
+    "enabled": false,
+    "smtpUrl": "smtps://smtp.gmail.com:465",
+    "username": "your.sender@gmail.com",
+    "password": "YOUR_GMAIL_APP_PASSWORD",
+    "fromName": "SkyDesk",
+    "caBundle": "C:/msys64/ucrt64/etc/ssl/certs/ca-bundle.crt",
+    "sendPasswordOnRegister": false
+  },
+  "ui": {
+    "appName": "SkyDesk",
+    "font": "assets/font.otf",
+    "fontBold": "assets/font_bold.otf",
+    "background": "assets/background.jpg",
+    "introFolder": "assets/intro"
+  },
+  "admin": {
+    "username": "admin",
+    "password": "CHANGE_ME_ADMIN_PASSWORD"
+  }
+}
