@@ -106,9 +106,7 @@ SkyDesk/
 2. Commit small, clear changes and push the branch.
 3. Open a Pull Request. Never commit `config.json` or any password.
 
-## License
-No license has been chosen yet. Add a `LICENSE` file (for example MIT) before others reuse the code.
-The Inter font in `assets/` is licensed under the SIL Open Font License (`assets/INTER_LICENSE.txt`).
-
 ## Authors
-Your name(s) here.
+Farhan Asif
+M.Shaheer
+Jawad Akhtar
